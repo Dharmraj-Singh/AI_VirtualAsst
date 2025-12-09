@@ -23,6 +23,11 @@ try {
   return result.data
 } catch (error) {
   console.log(error)
+   return {
+      type: "error",
+      userInput: command,
+      response: "Sorry, something went wrong while talking to the server.",
+    };
 }
     }
 
